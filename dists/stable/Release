@@ -1,0 +1,28 @@
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 09 Dec 2026 10:09:12 +0000
+Label: Bidrock
+Origin: Bidrock
+Suite: stable
+MD5Sum:
+ 24a61bb4755a6aea082feecb38830f48              531 main/binary-amd64/Packages
+ 4a496bac9212c0859fddf400a73d9e1b              394 main/binary-amd64/Packages.gz
+ 24a61bb4755a6aea082feecb38830f48              531 main/binary-arm64/Packages
+ 4a496bac9212c0859fddf400a73d9e1b              394 main/binary-arm64/Packages.gz
+SHA1:
+ de273bb646871d37b776c6b11bef3701c868e5a4              531 main/binary-amd64/Packages
+ 520e9cb41fc5512220dbf2bc81bf10418fc5ab99              394 main/binary-amd64/Packages.gz
+ de273bb646871d37b776c6b11bef3701c868e5a4              531 main/binary-arm64/Packages
+ 520e9cb41fc5512220dbf2bc81bf10418fc5ab99              394 main/binary-arm64/Packages.gz
+SHA256:
+ 633419e4bc30fbb297b1667548cb6e09904dfbf14d50be27681ecb2233905c5a              531 main/binary-amd64/Packages
+ f618c208b9ec808032aeee5d96d6522040e5f0b83dc9cb3ccd7fb38fcb21abd3              394 main/binary-amd64/Packages.gz
+ 633419e4bc30fbb297b1667548cb6e09904dfbf14d50be27681ecb2233905c5a              531 main/binary-arm64/Packages
+ f618c208b9ec808032aeee5d96d6522040e5f0b83dc9cb3ccd7fb38fcb21abd3              394 main/binary-arm64/Packages.gz
+SHA512:
+ 1e3a676250a0789251aea5777a20e4438153db00d39e4e3ab34689962f3e506b9774533c8834acdcc10dd48fa4d4dd49eb0120c0030e5d03700e22fb1aa7433f              531 main/binary-amd64/Packages
+ ef9b32f24039f3f18afc7b78fe19ff65e51e00b668b9c87ed32d7cb592eaace3189486283dd1fa4895c995c82f7892e0ed5340b58dbdf0180fc0508ff8b539e2              394 main/binary-amd64/Packages.gz
+ 1e3a676250a0789251aea5777a20e4438153db00d39e4e3ab34689962f3e506b9774533c8834acdcc10dd48fa4d4dd49eb0120c0030e5d03700e22fb1aa7433f              531 main/binary-arm64/Packages
+ ef9b32f24039f3f18afc7b78fe19ff65e51e00b668b9c87ed32d7cb592eaace3189486283dd1fa4895c995c82f7892e0ed5340b58dbdf0180fc0508ff8b539e2              394 main/binary-arm64/Packages.gz

@@ -1,0 +1,15 @@
+Package: maskotto
+Version: 0.4.0
+Architecture: all
+Maintainer: Bidrock <support@bidrock.io>
+Depends: python3 (>= 3.11), perl, bash, curl, ca-certificates, coreutils
+Filename: pool/main/m/maskotto/maskotto_0.4.0_all.deb
+Size: 17552
+MD5sum: 22d72ba859a92777390f7578464f0e51
+SHA1: 2cb318c593e65f36b6df152d1e952f6b1335b6ce
+SHA256: 74fca219e0b198abb62458fc2eeec35fabe5130573e1ac8a6e184077a709f1ea
+Section: utils
+Priority: optional
+Homepage: https://maskotto.bidrock.io
+Description: Connect local coding clients to a Maskotto workspace
+
