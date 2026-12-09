@@ -1,6 +1,6 @@
 # Bidrock apt repository
 
-Maskotto client for Debian 12+ and Ubuntu 24.04+ (amd64 and arm64). Install curl and ca-certificates if necessary. Add the source once; its embedded public key is scoped to this repository. Signing fingerprint: `F18A76D93CF62F72082449E19D87F41BA46626CB`.
+Maskotto client for Ubuntu 24.04 or later (amd64 and arm64). Install curl and ca-certificates if necessary. Add the source once; its embedded public key is scoped to this repository. Signing fingerprint: `F18A76D93CF62F72082449E19D87F41BA46626CB`.
 
 ```sh
 sudo curl -fsSL https://bidrock.github.io/apt/bidrock.sources -o /etc/apt/sources.list.d/bidrock.sources
